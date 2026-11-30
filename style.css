@@ -1,0 +1,377 @@
+@charset "UTF-8";
+
+/*======== RESET CSS =========*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Krona One", sans-serif;
+    
+
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    display: block;
+    text-decoration: none;
+    color: #D9D9D9;
+}
+
+
+
+
+/*======== HEADER =========*/
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 70px;
+    background: #FF6C2D;
+}
+
+.logo{
+    position: relative;
+    background: url("image/logo1.png") no-repeat;
+    width: 100px;
+    height: 100px;
+    top:28px;
+    left: 16px;
+   
+}
+
+.nav1 {
+    display: flex;
+    gap: 600px;
+}
+
+.nav2 {
+    display: flex;
+    gap: 200px;
+
+}
+
+/*================================== main ==============================*/
+
+.banner {
+    width: 100%;
+    height: 700px;
+    background: #FF6C2D;
+}
+
+/*======== main-2 =========*/
+
+.main2 {
+    position: relative;
+    width: 100%;
+    height: 2800px;
+    padding-top: 50px;
+    background-color: #D9D9D9;
+}
+
+.h {
+    position: relative;
+    width: 100%;
+    height: 50px;
+    top: 87px;
+    background-color: #FF6C2D;
+    font-size: 30px;
+    color: #D9D9D9;
+    line-height: 50px;
+    letter-spacing: 50px;
+    white-space: nowrap;
+    overflow: hidden;
+
+
+}
+
+/*=====1====*/
+.cro {
+    display: flex;
+    position: relative;
+    align-items: flex-end;
+    gap: 20px;
+    top: 80px;
+    left: 60px;
+}
+
+.circle {
+    position: relative;
+    top: -900px;
+    left: 1200px;
+    width: 227px;
+    height: 228px;
+    background: url("image/motion2.png") no-repeat;
+    animation: circle 1s infinite steps(4);
+}
+
+@keyframes circle {
+    100% {
+        background-position: -908px 0;
+    }
+}
+
+.cro_img1 {
+    position: relative;
+    width: 470px;
+    height: 520px;
+    top: 120px;
+    background-color: #FF6C2D;
+}
+
+.cro_img2 {
+    position: relative;
+    width: 120px;
+    height: 140px;
+    top: 120px;
+    left: 45px;
+    background-color: #FF6C2D;
+}
+
+.cro_img3 {
+    position: relative;
+    width: 120px;
+    height: 140px;
+    top: 120px;
+    left: 60px;
+    background-color: #FF6C2D;
+}
+
+/*====2=====*/
+
+.cro1 {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    gap: 20px;
+    top: 98px;
+    left: 60px;
+}
+
+.circle2 {
+    position: relative;
+    top: -550px;
+    left: 50px;
+    width: 227px;
+    height: 228px;
+    background: url("image/motion3.png") no-repeat;
+    animation: circle 1s infinite steps(4);
+}
+
+@keyframes circle {
+    100% {
+        background-position: -908px 0;
+    }
+}
+
+.cro_img4 {
+    position: relative;
+    width: 470px;
+    height: 520px;
+    top: 230px;
+    left: 900px;
+    background-color: #FF6C2D;
+}
+
+.t1 {
+    position: relative;
+    color: #FF6C2D;
+    top: -3px;
+    left: 60px;
+    font-size: 33px;
+
+}
+
+.t2 {
+    position: relative;
+    color: #FF6C2D;
+    top: 10px;
+    left: 60px;
+    line-height: 33px;
+    font-family: "Nanum Gothic", sans-serif;
+}
+
+/*====3=====*/
+
+.t3 {
+    position: relative;
+    color: #FF6C2D;
+    left: 60px;
+    top: 20px;
+    line-height: 26px;
+    font-family: "Nanum Gothic", sans-serif;
+}
+
+.arrow{
+    position: relative;
+    display: flex;
+    gap: 20px;
+    top: 10px;
+
+}
+
+.arrow1 {
+    position: relative;
+    background: url("image/arrow.png") no-repeat;
+    width:200px;
+    height: 200px;
+    top:215px;
+    left: 330px;
+
+}
+
+.t4 {
+    position: relative;
+    color: #FF6C2D;
+    top: 105px;
+    left: 550px;
+    line-height: 26px;
+    font-family: "Nanum Gothic", sans-serif;
+}
+
+.arrow2 {
+    position: relative;
+    background: url("image/arrow.png") no-repeat;
+    width:200px;
+    height: 200px;
+    top:380px;
+    left: 700px;
+
+}
+
+.t5 {
+    position: relative;
+    color: #FF6C2D;
+    top: 200px;
+    left: 1110px;
+    line-height: 26px;
+    font-family: "Nanum Gothic", sans-serif;
+}
+
+
+.cro2 {
+    position: relative;
+    display: flex;
+    gap: 20px;
+    top: 80px;
+   
+
+}
+
+.cro_img5 {
+    position: relative;
+    width: 170px;
+    height: 170px;
+    left:-180px;
+    top: 50px;
+    background-color: #FF6C2D;
+}
+
+.cro_img6 {
+    position: relative;
+    width: 170px;
+    height: 170px;
+    top: 50px;
+    left:-170px;
+    background-color: #FF6C2D;
+}
+
+.cro_img7 {
+    position: relative;
+    width: 170px;
+    height: 170px;
+    top: 50px;
+    left: -160px;
+    background-color: #FF6C2D;
+}
+
+.cro_img8 {
+    position: relative;
+    width: 170px;
+    height: 170px;
+    top: 50px;
+    left: 440px;
+    background-color: #FF6C2D;
+}
+
+
+
+
+
+/* profile-box */
+#card {
+    width: 300px;
+    background: #fff;
+    padding: 24px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+#card img {
+    width: 80%;
+}
+
+#card p {
+    padding: 20px 0;
+    font-family: "Playwrite BE WAL Guides", cursive;
+}
+
+#card a {
+    display: block;
+    text-decoration: none;
+    width: 80%;
+    height: 50px;
+    background: #afdee4;
+    color: #000000;
+    font-weight: bold;
+    line-height: 50px;
+    margin: 0 auto;
+    font-family: "Roboto", sans-serif;
+}
+
+/*======== main-2 =========*/
+
+
+/*================================== FOOTER ==============================*/
+footer {
+
+    display: flex;
+    margin-top: 400px;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 620px;
+    background: url("image/footer.png") no-repeat;
+    background-color: #FF6C2D;
+    background-size:cover;
+    background-position: center;
+    
+
+}
+
+.information1 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size:12px;
+    gap: 10px;
+    left:260px;
+    top:40px;
+    font-family: "Nanum Gothic", sans-serif;
+    color: #D9D9D9;
+}
+
+.information2 {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    font-size:12px;
+    gap: 10px;
+    left:1160px;
+    top:-50px;
+    font-family: "Nanum Gothic", sans-serif;
+    color: #D9D9D9;
+}
